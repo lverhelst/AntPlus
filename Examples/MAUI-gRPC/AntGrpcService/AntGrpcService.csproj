@@ -10,7 +10,8 @@
 	<PropertyGroup>
 		<RuntimeIdentifier>win-x86</RuntimeIdentifier>
 		<PublishSingleFile>true</PublishSingleFile>
-		<PublishReadyToRun>true</PublishReadyToRun>
+		<EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+		<PublishReadyToRun>false</PublishReadyToRun>
 		<SelfContained>true</SelfContained>
 		<AssemblyVersion>2.0.0.0</AssemblyVersion>
 	</PropertyGroup>
